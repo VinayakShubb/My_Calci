@@ -18,7 +18,16 @@ def multiply(a, b):
 def divide(a, b):
     """Divide a by b"""
     return a / b
-
+def power(a, b):
+    """Raise a to the power of b"""
+    return a ** b
+# Corrected code
+def square_root(a):
+    """Calculate square root of a"""
+    if a < 0:
+        raise ValueError("Cannot calculate squareroot of negative number")
+    # This line is now correctly indented and will run for positive numbers
+    return a ** 0.5
 # TODO: Students will add multiply, divide, power, sqrt functions
 
 if __name__ == "__main__":
